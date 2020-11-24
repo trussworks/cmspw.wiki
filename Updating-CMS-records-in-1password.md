@@ -7,7 +7,7 @@ same password, and updating them all each time the EUA password changes.
 
 Here's one way to manage this hassle using `cmspw`, with the help of
 [`1password-cli`](https://1password.com/downloads/command-line/) and
-[`jq`](https://stedolan.github.io/jq/].
+[`jq`](https://stedolan.github.io/jq/).
 
 ## Dependencies
 
