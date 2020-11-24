@@ -43,10 +43,11 @@ if ! command -v op >/dev/null 2>&1 ; then echo "Missing dependency: op. Try: 'br
 
 tag="eua"
 
-# generate new password for EUA
 if [[ -n "$1" ]] ; then
+  # use the password the caller provided
   new_password="$1"
 else
+  # generate new password for EUA
   new_password="$(set -x ; cmspw --ruleset eua)" || exit
 fi
   
