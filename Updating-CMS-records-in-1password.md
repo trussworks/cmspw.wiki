@@ -44,8 +44,12 @@ if ! command -v op >/dev/null 2>&1 ; then echo "Missing dependency: op. Try: 'br
 tag="eua"
 
 # generate new password for EUA
-new_password="$(set -x ; cmspw --ruleset eua)" || exit
-
+if [[ -n "$1" ]] ; then
+  new_password="$1"
+else
+  new_password="$(set -x ; cmspw --ruleset eua)" || exit
+fi
+  
 # shellcheck disable=SC2154
 if [[ -z "$OP_SESSION_truss" ]] ; then
   eval "$(op signin)" || exit
