@@ -67,7 +67,7 @@ Save this file somewhere and run it with bash. For example, if you saved the scr
 $ cmspw --ruleset eua
 aXEQ1wez
 # Go to https://eua.cms.gov and change your account password to 'aXEQ1wez'
-$ bash cms1p 
+$ bash cms1p aXEQ1wez
 + line 23: op edit item uy6tit5yhvavxn6lz7k73y64ya password=aXEQ1wez
 + line 23: op edit item 46zlscpxc5hdvk3gmnfvfpp2la password=aXEQ1wez
 + line 23: op edit item 7z42pjyw6jdjjmtmo2vkhbfrri password=aXEQ1wez
